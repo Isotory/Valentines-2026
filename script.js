@@ -1,0 +1,199 @@
+// Elements
+const envelope = document.getElementById("envelope-container");
+const letter = document.getElementById("letter-container");
+const noBtn = document.querySelector(".no-btn");
+const yesBtn = document.querySelector(".btn[alt='Yes']");
+const clickButton = document.getElementById("click-button");
+
+const title = document.getElementById("letter-title");
+const catImg = document.getElementById("letter-cat");
+const buttons = document.getElementById("letter-buttons");
+const finalText = document.getElementById("final-text");
+//const letterone = document.getElementById("img-l1");
+//const lettertwo = document.getElementById("img-l2");
+//const letterthree = document.getElementById("img-l3");
+
+
+
+ 
+
+// Click Envelope
+
+envelope.addEventListener("click", () => {
+    envelope.style.display = "none";
+    letter.style.display = "flex";
+
+    setTimeout( () => {
+        document.querySelector(".letter-window").classList.add("open");
+    },50);
+
+    clickButton.style.display = "none";
+
+});
+
+
+
+// Logic to move the NO btn
+
+//noBtn.addEventListener("mouseover", () => {
+//    const min = 200;
+//    const max = 200;
+//
+//    const distance = Math.random() * (max - min) + min;
+//    const angle = Math.random() * Math.PI * 2;
+//
+//    const moveX = Math.cos(angle) * distance;
+//    const moveY = Math.sin(angle) * distance;
+//
+//    noBtn.style.transition = "transform 0.3s ease";
+//    noBtn.style.transform = `translate(${moveX}px, ${moveY}px)`;
+//});
+
+
+
+let yesScale = 1;
+
+yesBtn.style.position = "relative"
+yesBtn.style.transformOrigin = "center center";
+yesBtn.style.transition = "transform 0.3s ease";
+
+noBtn.addEventListener("click", () => {
+    yesScale += 2;
+
+    if (yesBtn.style.position !== "fixed") {
+        yesBtn.style.position = "fixed";
+        yesBtn.style.top = "50%";
+        yesBtn.style.left = "50%";
+        yesBtn.style.transform = `translate(-50%, -50%) scale(${yesScale})`;
+    }else{
+        yesBtn.style.transform = `translate(-50%, -50%) scale(${yesScale})`;
+    }
+});
+
+
+yesBtn.addEventListener("click", () => {
+    title.textContent = "Yippee! I love you baby :]";
+
+    catImg.src = "cat_dance.gif";
+
+    document.querySelector(".letter-window").classList.add("final");
+
+    buttons.style.display = "none";
+
+    clickButton.style.display = "block";
+
+
+    
+});
+
+
+let clickbutton = document.querySelector("button")
+
+clickButton.addEventListener("click", () => {
+    window.location.href = "letter.html";
+
+})
+
+
+
+//    title.textContent = "Letter for you";
+//
+//    catImg.style.display="none"; 
+//    clickButton.style.display = "none";
+//    letter.style.display = "none";
+//
+
+//    letterone.style.display = "block";
+//    lettertwo.style.display = "block";
+//    letterthree.style.display = "block";
+
+//})
+
+
+
+
+
+
+
+
+//const openlettersBtn = document.getElementsById("open-letters");
+//const lettersContainer = document.getElementById("letters-container");
+
+//openlettersBtn.addEventListener("click" , () => {
+//    document.getElementById("letter container").style.display = "none";
+//    lettersContainer.style.display - "block";
+//})
+
+
+
+
+
+
+
+
+//All elements
+//const envelope = document.getElementById("envelope-container");
+//const letter=document.getElementById("letter-container")
+//const noBtn = document.querySelector(".nobtn");
+//const yesBtn = document.querySelector(".btn[alt='Yes']");
+//
+//const title = document.getElementById("letter-title");
+//const catImg = document.getElementById("letter-cat");
+//const buttons = document.getElementById("letter-buttons");
+//const finalText = document.getElementById("final-text");
+//
+// Click envelope
+//
+//envelope.addEventListener ("click", () => {
+//    envelope.style.display = "none";
+//    letter.style.display = "flex";
+//
+//    setTimeout( () => {
+//        document.querySelector(".letter-window").classList.add("open");
+//    }, 50);
+//} );
+
+
+
+
+
+
+//Yes btn grow
+
+//let yesScale = 1;
+
+//yesBtn.style.position="relative"
+//yesBtn.style.transformorigin = "center center";
+//yesBtn.style.transition = "transform 0.3s ease";
+
+//noBtn.addEventListener("click", () => {
+//    yesScale += 2;
+
+//    if (yesBtn.style.position !== "fixed") {
+//        yesBtn.style.position = "fixed";
+//        yesBtn.style.top = "50%";
+//        yesBtn.style.left = "50%";
+//        yesBtn.style.transform = `translate(-50%, -50%) scale(${yesScale})`;
+//    } else {
+//        yesBtn.style.transform = `tranmslate(-50%, -50%) scale (${yesScale})`;
+//    }
+//}); 
+
+//yes is clicked
+
+
+
+
+
+//yesBtn.Btn.addEventListener("click", () => {
+//    title.textContent = "yay";
+//
+//    usagiImg.src = "cat_dance.gif";
+//
+//    document.querySelector(".letter-window").classList.add("final")
+//
+//    buttons.style.display = "none";
+//
+//    finalText.style.display = "block";
+//
+//})

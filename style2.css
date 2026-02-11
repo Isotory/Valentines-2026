@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("heart-bg.png");
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+
+html, body {
+  min-height: 100%;
+  overflow-y: auto;
+}
+
+/* Love Letters page */
+
+.drawing {
+    width: 100vw;
+    max-width: 800px;
+    margin: auto;
+    display: block;
+    padding: 20px 20px 0 20px;
+    transition: transform 1s ease;
+}
+
+.img-l1 {
+    width: 100vw;
+    max-width: 800px;
+    margin: auto;
+    display: block;
+    padding: 20px 20px 0 20px;
+    transition: transform 1s ease;
+}
+
+
+.img-l2 {
+    width: 100vw;
+    max-width: 800px;
+    margin: auto;
+    display: block;
+    padding: 20px 20px 0 20px;
+    transition: transform 1s ease;
+}
+
+
+.img-l3 {
+    width: 100vw;
+    max-width: 800px;
+    margin: auto;
+    display: block;
+    padding: 20px 20px 0 20px;
+    transition: transform 1s ease;
+    
+} 
+
+.hachiusa {
+    width: 100vw;
+    max-width: 800px;
+    margin: auto;
+    display: block;
+    padding: 20px 20px 20px 20px;
+    transition: transform 1s ease;
+}
+
